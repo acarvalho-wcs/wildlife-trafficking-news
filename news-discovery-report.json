@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T18:44:25Z",
+  "generated_at": "2026-11-30T23:27:18Z",
   "lookback_days": 7,
   "queries_run": 22,
   "published_count": 235,
   "existing_candidate_count": 110,
-  "new_candidates_added": 0,
-  "resulting_candidate_count": 110,
+  "new_candidates_added": 11,
+  "resulting_candidate_count": 121,
   "languages_queried": [
     "ar",
     "en",
@@ -21,5 +21,17 @@
     "vi",
     "zh"
   ],
-  "new_candidate_ids": []
+  "new_candidate_ids": [
+    "candidate-97632a6223b854df",
+    "candidate-1549cd132bc7f6f5",
+    "candidate-740c840eeef3b6ff",
+    "candidate-2ad085efcb073034",
+    "candidate-b0bef5c859107d1e",
+    "candidate-b3b695d062917b43",
+    "candidate-023fb8c754bd29dd",
+    "candidate-89147c3fc6eb1093",
+    "candidate-cbe980ea3b625c00",
+    "candidate-55b290438d108ab8",
+    "candidate-557702642cb386bc"
+  ]
 }
