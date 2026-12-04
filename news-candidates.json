@@ -1,14 +1,31 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T12:39:50Z",
+  "updated_at": "2026-12-04T19:08:32Z",
   "editorial_criterion": {
     "pt": "Reportagens que investigam redes, mercados, causas e impactos do tráfico. Notícias de apreensões isoladas não integram o acervo.",
     "en": "In-depth reporting on networks, markets, drivers and impacts of wildlife trafficking. Brief reports focused on isolated seizures are excluded.",
     "es": "Reportajes que investigan redes, mercados, causas e impactos del tráfico. Las noticias centradas en decomisos aislados no integran el acervo."
   },
   "note": "Automated multilingual discovery queue. Items are not public until curated into news.json.",
-  "count": 121,
+  "count": 122,
   "candidates": [
+    {
+      "id": "candidate-8f7994eaf4c1d5be",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-03",
+      "outlet_domain": "cartacapital.com.br",
+      "authors_raw": [],
+      "original_language_hint": "Portuguese",
+      "original_title": "Projeto contra tráfico de animais abre exceção para agropecuária e deputado pede veto a Lula",
+      "source_url": "https://cartacapital.com.br/politica/projeto-contra-trafico-de-animais-abre-excecao-para-agropecuaria-e-deputado-pede-veto-a-lula",
+      "source_description": "Célio Studart (PSD-CE), presidente da Frente em Defesa da Vida Animal, diz considerar que brecha dá ao setor poder para definir o que é maus-tratos",
+      "discovery_query": "wildlife trafficking",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 5,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-04T19:07:07Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
     {
       "id": "candidate-1549cd132bc7f6f5",
       "status": "CANDIDATE_UNREVIEWED",
