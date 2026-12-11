@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T00:57:09Z",
+  "generated_at": "2026-12-11T03:34:16Z",
   "lookback_days": 7,
   "queries_run": 22,
   "published_count": 235,
   "existing_candidate_count": 122,
-  "new_candidates_added": 0,
-  "resulting_candidate_count": 122,
+  "new_candidates_added": 1,
+  "resulting_candidate_count": 123,
   "languages_queried": [
     "ar",
     "en",
@@ -21,5 +21,7 @@
     "vi",
     "zh"
   ],
-  "new_candidate_ids": []
+  "new_candidate_ids": [
+    "candidate-76814ec58b47f95a"
+  ]
 }
