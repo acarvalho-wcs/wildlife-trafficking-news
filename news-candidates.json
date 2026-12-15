@@ -1,14 +1,50 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T01:58:29Z",
+  "updated_at": "2026-12-15T07:44:04Z",
   "editorial_criterion": {
     "pt": "Reportagens que investigam redes, mercados, causas e impactos do tráfico. Notícias de apreensões isoladas não integram o acervo.",
     "en": "In-depth reporting on networks, markets, drivers and impacts of wildlife trafficking. Brief reports focused on isolated seizures are excluded.",
     "es": "Reportajes que investigan redes, mercados, causas e impactos del tráfico. Las noticias centradas en decomisos aislados no integran el acervo."
   },
   "note": "Automated multilingual discovery queue. Items are not public until curated into news.json.",
-  "count": 123,
+  "count": 125,
   "candidates": [
+    {
+      "id": "candidate-72bf43a9d6dc51e7",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-14",
+      "outlet_domain": "neuquenalinstante.com.ar",
+      "authors_raw": [],
+      "original_language_hint": "Spanish",
+      "original_title": "Científicas Neuquinas: investigar el comportamiento del guanaco y hacer ciencia desde San Martín de los Andes",
+      "source_url": "https://neuquenalinstante.com.ar/noticias/2026/12/14/150616-cientificas-neuquinas-investigar-el-comportamiento-del-guanaco-y-hacer-ciencia-desde-san-martin-de-los-andes",
+      "source_description": "La nueva entrega del ciclo de ANIDE presenta a Antonella Panebianco, bióloga e investigadora del CONICET y la Universidad Nacional del Comahue. Desde el estudio de la fauna silvestre, desarrolla investigaciones sobre la fisiología, el comportamiento y la relación de los animales con su ambiente.",
+      "discovery_query": "wildlife trafficking",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 7,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-15T07:42:10Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
+    {
+      "id": "candidate-808b421b9d02f4c7",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-12",
+      "outlet_domain": "canal26.com",
+      "authors_raw": [
+        "Emanuel Oliva"
+      ],
+      "original_language_hint": "Spanish",
+      "original_title": "Tiene 1.054 habitantes y cautiva con sus cascadas y arroyos: el pueblo bonaerense ideal para viajar y desconectar en el verano 2027 | canal26.com",
+      "source_url": "https://canal26.com/turismo/2026/12/12/tiene-1054-habitantes-y-cautiva-con-sus-cascadas-y-arroyos-el-pueblo-bonaerense-ideal-para-viajar-y-desconectar-en-el-verano-2027",
+      "source_description": "A unos 560 kilómetros de la Ciudad de Buenos Aires, un pintoresco pueblo conserva el ritmo sereno de las pequeñas localidades rurales del sur bonaerense. Sus cursos de agua, pequeños saltos, construcciones históricas y una convocante fiesta popular lo convierten en una alternativa para disfrutar unos días lejos del movimiento de la ciudad.",
+      "discovery_query": "wildlife trafficking",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 3,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-15T07:42:11Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
     {
       "id": "candidate-76814ec58b47f95a",
       "status": "CANDIDATE_UNREVIEWED",
