@@ -1,14 +1,67 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T16:18:08Z",
+  "updated_at": "2026-12-19T15:31:15Z",
   "editorial_criterion": {
     "pt": "Reportagens que investigam redes, mercados, causas e impactos do tráfico. Notícias de apreensões isoladas não integram o acervo.",
     "en": "In-depth reporting on networks, markets, drivers and impacts of wildlife trafficking. Brief reports focused on isolated seizures are excluded.",
     "es": "Reportajes que investigan redes, mercados, causas e impactos del tráfico. Las noticias centradas en decomisos aislados no integran el acervo."
   },
   "note": "Automated multilingual discovery queue. Items are not public until curated into news.json.",
-  "count": 126,
+  "count": 129,
   "candidates": [
+    {
+      "id": "candidate-855f2419931180cb",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-17",
+      "outlet_domain": "ecoticias.com",
+      "authors_raw": [],
+      "original_language_hint": "Spanish",
+      "original_title": "Interpol asesta un golpe mundial al tráfico ilegal de especies en 139 países con más de 60.000 ejemplares y productos decomisados y 1.100 sospechosos identificados",
+      "source_url": "https://ecoticias.com/naturaleza/interpol-trafico-ilegal-especies-139-paises-60000-ejemplares",
+      "source_description": "La Operación Thunder 2026 de Interpol y la Organización Mundial de Aduanas se hizo en 139 países. Logró más de 60.000 decomisos de fauna y flora",
+      "discovery_query": "illegal wildlife trade",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 3,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-19T15:29:03Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
+    {
+      "id": "candidate-b77b1a50505c311d",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-16",
+      "outlet_domain": "panamaamerica.com.pa",
+      "authors_raw": [],
+      "original_language_hint": "Spanish",
+      "original_title": "Caen cuatro por tráfico ilegal de aletas de tiburón con destino a Hong Kong",
+      "source_url": "https://panamaamerica.com.pa/sucesos/caen-cuatro-por-trafico-ilegal-de-aletas-de-tiburon-con-destino-hong-kong-1283470",
+      "source_description": "Cuatro personas fueron aprehendidas en Panamá, Coclé y Los Santos por una presunta red de tráfico ilegal de aletas de tiburón hacia Hong Kong.",
+      "discovery_query": "illegal wildlife trade",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 5,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-19T15:29:05Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
+    {
+      "id": "candidate-ae46d02688188c5b",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2026-12-16",
+      "outlet_domain": "inforegion.pe",
+      "authors_raw": [
+        "Inforegion Redacción"
+      ],
+      "original_language_hint": "Spanish",
+      "original_title": "Se recuperaron más de 5400 animales silvestres víctimas del tráfico ilegal en Perú entre enero y octubre de 2026",
+      "source_url": "https://inforegion.pe/se-recuperaron-mas-de-5400-animales-silvestres-victimas-del-trafico-ilegal-en-peru-entre-enero-y-octubre-de-2026",
+      "source_description": "Entre enero y octubre de 2026, el SERFOR contribuyó a recuperar 5495 animales silvestres vivos en el país.",
+      "discovery_query": "illegal wildlife trade",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 5,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-19T15:29:04Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
     {
       "id": "candidate-72bf43a9d6dc51e7",
       "status": "CANDIDATE_UNREVIEWED",
