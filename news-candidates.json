@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T17:16:36Z",
+  "updated_at": "2026-12-26T16:29:40Z",
   "editorial_criterion": {
     "pt": "Reportagens que investigam redes, mercados, causas e impactos do tráfico. Notícias de apreensões isoladas não integram o acervo.",
     "en": "In-depth reporting on networks, markets, drivers and impacts of wildlife trafficking. Brief reports focused on isolated seizures are excluded.",
     "es": "Reportajes que investigan redes, mercados, causas e impactos del tráfico. Las noticias centradas en decomisos aislados no integran el acervo."
   },
   "note": "Automated multilingual discovery queue. Items are not public until curated into news.json.",
-  "count": 129,
+  "count": 130,
   "candidates": [
     {
       "id": "candidate-855f2419931180cb",
@@ -2288,6 +2288,25 @@
       "broad_reporting_score": 3,
       "inspection_status": "OK",
       "discovered_at": "2026-09-29T16:32:14Z",
+      "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
+    },
+    {
+      "id": "candidate-a0ded587e6629549",
+      "status": "CANDIDATE_UNREVIEWED",
+      "publication_date": "2025-02-12",
+      "outlet_domain": "news.mongabay.com",
+      "authors_raw": [
+        "Jeremy Hance"
+      ],
+      "original_language_hint": "English",
+      "original_title": "Meet the giant rats fighting wildlife trafficking",
+      "source_url": "https://news.mongabay.com/2025/02/meet-the-giant-rats-fighting-wildlife-trafficking",
+      "source_description": "MOROGORO, Tanzania — Often dismissed as pests, rats have long been misunderstood. But the African giant pouched rat (Cricetomys ansorgei), the world’s longest, is challenging that perception. With its intelligence and super sense of smell, this species has captured the interest of scientists in Tanzania, who now plan to use it as a crime fighter […]",
+      "discovery_query": "wildlife trafficking",
+      "discovery_query_language": "en",
+      "broad_reporting_score": 3,
+      "inspection_status": "OK",
+      "discovered_at": "2026-12-26T16:27:33Z",
       "editorial_note": "Requires PT/EN/ES enrichment and human/AI editorial validation before publication in news.json."
     },
     {
