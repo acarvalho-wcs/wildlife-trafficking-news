@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T17:44:25Z",
+  "generated_at": "2026-12-31T17:58:38Z",
   "lookback_days": 7,
   "queries_run": 22,
   "published_count": 235,
-  "existing_candidate_count": 130,
-  "new_candidates_added": 17,
-  "resulting_candidate_count": 147,
+  "existing_candidate_count": 147,
+  "new_candidates_added": 8,
+  "resulting_candidate_count": 155,
   "languages_queried": [
     "ar",
     "en",
@@ -22,22 +22,13 @@
     "zh"
   ],
   "new_candidate_ids": [
-    "candidate-e9bad606a535b4a0",
-    "candidate-b39e30d68a70b2d1",
-    "candidate-d5c46d58ed4e3e97",
-    "candidate-1662e772321db2ed",
-    "candidate-c7711bd37ed39252",
-    "candidate-d5289896c0762e3f",
-    "candidate-6d2144ae04f0dca0",
-    "candidate-c804ab8c0c1f9e7f",
-    "candidate-a88fced9f51ca3a6",
-    "candidate-9d8bc009c580a4af",
-    "candidate-549b07d222d9a908",
-    "candidate-0736d5b4d59a66c0",
-    "candidate-774c93a2443d3cfa",
-    "candidate-9cc87aa6fafb71d7",
-    "candidate-ae3200ce7f7bb909",
-    "candidate-baca10523eb88e9a",
-    "candidate-5a5c23142ce45335"
+    "candidate-7f89887193b1354a",
+    "candidate-ccca9b4f2961910a",
+    "candidate-23f7fac619774e18",
+    "candidate-1bcd8050914a6665",
+    "candidate-55c4bde74b7a70b3",
+    "candidate-a4697b4ac30357ba",
+    "candidate-dded7865ed35633d",
+    "candidate-121d5209bb461358"
   ]
 }
